@@ -52,7 +52,61 @@ CodeAlpha_LanguageTranslationTool/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone 
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .gitignore
+        README.md
+        app.py
+        assets.py
+        database.py
+        requirements.txt
+        translation_service.py
+
+nothing added to commit but untracked files present (use "git add" to track)
+(venv) PS C:\Users\chanc\OneDrive\02_PROJECTS\CodeAlpha_LanguageTranslationTool> git add .
+(venv) PS C:\Users\chanc\OneDrive\02_PROJECTS\CodeAlpha_LanguageTranslationTool> git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .gitignore
+        new file:   README.md
+        new file:   app.py
+        new file:   assets.py
+        new file:   database.py
+        new file:   requirements.txt
+        new file:   translation_service.py
+
+(venv) PS C:\Users\chanc\OneDrive\02_PROJECTS\CodeAlpha_LanguageTranslationTool> git commit -m "Initial commit: Lingua Language Translation Platform"
+[main (root-commit) 8147998] Initial commit: Lingua Language Translation Platform
+ 7 files changed, 1381 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 app.py
+ create mode 100644 assets.py
+ create mode 100644 database.py
+ create mode 100644 requirements.txt
+ create mode 100644 translation_service.py
+(venv) PS C:\Users\chanc\OneDrive\02_PROJECTS\CodeAlpha_LanguageTranslationTool> git log --oneline
+8147998 (HEAD -> main) Initial commit: Lingua Language Translation Platform
+(venv) PS C:\Users\chanc\OneDrive\02_PROJECTS\CodeAlpha_LanguageTranslationTool> git remote add origin https://github.com/chanchalbisen2005/Lingua-Language-Translation-Platform.git
+(venv) PS C:\Users\chanc\OneDrive\02_PROJECTS\CodeAlpha_LanguageTranslationTool> git push -u origin main
+Enumerating objects: 9, done.
+Counting objects: 100% (9/9), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (9/9), 8.86 KiB | 1.48 MiB/s, done.
+Total 9 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/chanchalbisen2005/Lingua-Language-Translation-Platform.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+(venv) PS C:\Users\chanc\OneDrive\02_PROJECTS\CodeAlpha_LanguageTranslationTool> 
 ```
 
 ### 2. Navigate to the Project Folder
